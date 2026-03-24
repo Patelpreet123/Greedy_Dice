@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <button class="b b_r">Rules</button>
+    <main>
+      <section class="p p_0 pa">
+        <h2 class="name" id="n_0">👤Player 1</h2>
+        <p class="score" id="s_0">0</p>
+        <div class="current">
+          <p class="c1">Current</p>
+          <p class="c2" id="c_0">0</p>
+        </div>
+      </section>
+      <section class="p p_1">
+        <h2 class="name" id="n_1">Player 2</h2>
+        <p class="score" id="s_1">0</p>
+        <div class="current">
+          <p class="c1">Current</p>
+          <p class="c2" id="c_1">0</p>
+        </div>
+      </section>
+
+      <img src="dice-6.png" alt="Playing dice" class="dice" />
+      <button class="b b_new">New game</button>
+      <button class="b b_roll">Roll dice</button>
+      <button class="b b_hold">Hold</button>
+    </main>
+    <div class="r hidden">
+      <div class="r1">
+        <h3>Game Rules</h3>
+        <p>> Roll the dice to add to your current score.</p>
+        <p>> If you roll a 1, you lose current score & turn ends.</p>
+        <p>> Press "Hold" to add current score to total.</p>
+        <p>> First player to reach 100 wins.</p>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
